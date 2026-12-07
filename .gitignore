@@ -1,0 +1,4 @@
+berkas/*.pdf
+!berkas/contoh-*.pdf
+upload-hosting.zip
+database-hosting.sql
